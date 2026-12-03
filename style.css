@@ -1,0 +1,22 @@
+/*
+Theme Name: Booster Starter
+Description: A minimal classic WordPress starter theme with Elementor Theme Builder integration.
+Version: 1.0.0
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Text Domain: booster-starter
+*/
+:root { --ink:#172033; --muted:#526078; --accent:#2456a6; --line:#dce2ea; --width:1400px; }
+*, *::before, *::after { box-sizing:border-box; }
+body { margin:0; color:var(--ink); background:#fff; font-family:system-ui,sans-serif; line-height:1.7; }
+a { color:var(--accent); } a:focus-visible, button:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+img { max-width:100%; height:auto; } .aligncenter { display:block; margin-inline:auto; }
+.bs-wrap { width:min(var(--width),calc(100% - 48px)); margin-inline:auto; }
+.bs-header { border-bottom:1px solid var(--line); } .bs-header .bs-wrap { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:20px; padding-block:20px; }
+.bs-brand { font-size:1.25rem; font-weight:700; text-decoration:none; color:var(--ink); } .custom-logo { max-width:200px; }
+.bs-nav ul { list-style:none; display:flex; flex-wrap:wrap; gap:16px; padding:0; margin:0; } .bs-nav ul ul { padding-inline-start:14px; } .bs-nav a { text-decoration:none; }
+.bs-content { padding-block:48px; overflow-wrap:anywhere; } .bs-entry { margin-bottom:32px; } .bs-entry + .bs-entry { border-top:1px solid var(--line); padding-top:24px; }
+.bs-entry h1,.bs-entry h2 { line-height:1.2; } .bs-footer { border-top:1px solid var(--line); color:var(--muted); padding-block:22px; }
+.skip-link { position:absolute; top:0; left:0; transform:translateY(-120%); background:#fff; padding:10px; z-index:99999; } .skip-link:focus { transform:none; }
+@media(max-width:600px) { .bs-wrap { width:calc(100% - 32px); } .bs-header .bs-wrap { align-items:flex-start; flex-direction:column; } .bs-content { padding-block:28px; } }
